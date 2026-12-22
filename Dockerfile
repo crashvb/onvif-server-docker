@@ -1,10 +1,10 @@
-FROM crashvb/supervisord:202303200348@sha256:1c05cdea0ff8ab86c651273b4b9aae5f63e5763860f651f3624ac7f630ea10d4
+FROM crashvb/supervisord:202612221604@sha256:c34c3308e38aeea845695ff009b75200fa7d03b8adb0697c09f08971f34ae560
 ARG org_opencontainers_image_created=undefined
 ARG org_opencontainers_image_revision=undefined
 LABEL \
 	org.opencontainers.image.authors="Richard Davis <crashvb@gmail.com>" \
-	org.opencontainers.image.base.digest="sha256:1c05cdea0ff8ab86c651273b4b9aae5f63e5763860f651f3624ac7f630ea10d4" \
-	org.opencontainers.image.base.name="crashvb/supervisord:202303200348" \
+	org.opencontainers.image.base.digest="sha256:c34c3308e38aeea845695ff009b75200fa7d03b8adb0697c09f08971f34ae560" \
+	org.opencontainers.image.base.name="crashvb/supervisord:202612221604" \
 	org.opencontainers.image.created="${org_opencontainers_image_created}" \
 	org.opencontainers.image.description="Image containing Happytimesoft ONVIF Server." \
 	org.opencontainers.image.licenses="Apache-2.0" \
