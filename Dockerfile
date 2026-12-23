@@ -14,7 +14,7 @@ LABEL \
 	org.opencontainers.image.url="https://github.com/crashvb/onvif-server-docker"
 
 # Install packages, download files ...
-RUN docker-apt libasound2 libxcb1 ssl-cert stunnel
+RUN docker-apt libasound2t64 libxcb1 ssl-cert stunnel
 
 # Configure: onvif-server
 ENV \
