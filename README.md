@@ -51,7 +51,10 @@ The embedded entrypoint script is located at `/etc/entrypoint.d/rtsp-server` and
    └─ secrets/
       ├─ onvif-server.crt
       ├─ onvif-server.key
-      └─ onvif-serverca.crt
+      ├─ onvif-serverca.crt
+      ├─ rtsp-server.crt
+      ├─ rtsp-server.key
+      └─ rtsp-serverca.crt
 ```
 
 ### Exposed Ports

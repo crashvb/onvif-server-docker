@@ -13,7 +13,7 @@ if [[ ! -e "${EP_RUN}" ]] ; then
 	echo onvif-serverca.crt >> /etc/ca-certificates.conf
 	update-ca-certificates
 
-	path="${ONVIF_SERVER_CONFIG}/config.xml"
+	path="${ONVIF_SERVER_CONFIG}/onvif.cfg"
 	if [[ -f "${path}" ]] ; then
 		log "Deploying: ${path} ..."
 		cp --force "${path}" "${ONVIF_SERVER_HOME}/"

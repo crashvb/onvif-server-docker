@@ -28,7 +28,7 @@ pipeline {
 						sh """
 							docker buildx build \
 								--builder "${builder}" \
-								--platform linux/amd64,linux/arm64 \
+								--platform linux/amd64 \
 								--tag "${env.DOCKER_IMAGE_NAME}:${env.DOCKER_TAG}" \
 								--build-arg "org_opencontainers_image_created=${env.tag_date}" \
 								--build-arg "org_opencontainers_image_revision=${env.tag_commit}" \
@@ -60,8 +60,8 @@ pipeline {
 								"oci-layout://${env.WORKSPACE}/${env.OCI_LAYOUT}:${env.DOCKER_TAG}"
 						"""
 						def manifest = sh(script: "docker buildx imagetools inspect '${image}:${env.DOCKER_TAG}'", returnStdout: true)
-						if (!manifest.contains("linux/amd64") || !manifest.contains("linux/arm64")) {
-							error("Missing AMD64 or ARM64 manifest for ${image}:${env.DOCKER_TAG}")
+						if (!manifest.contains("linux/amd64")) {
+							error("Missing AMD64 manifest for ${image}:${env.DOCKER_TAG}")
 						}
 					}
 					docker.withRegistry(env.DOCKER_REGISTRY_PRIVATE, "docker-registry-token") {
